@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+ 
+# Frinz Aegon Vonn Biasora — Engineering Portfolio
 
-# Run and deploy your AI Studio app
+Personal Computer Engineering portfolio web application showcasing software projects, web/mobile applications, and embedded hardware integration work.
 
-This contains everything you need to run your app locally.
+**Live Site:** [https://portfolio-engr.web.app](https://portfolio-engr.web.app)
 
-View your app in AI Studio: https://ai.studio/apps/39c782d7-17c3-4152-85ba-30f83ee76db2
+---
 
-## Run Locally
+## 🛠️ Tech Stack
 
-**Prerequisites:**  Node.js
+- **Frontend:** React, TypeScript, Vite
+- **Hosting & Config:** Firebase Hosting (`.firebaserc`, `firebase.json`)
+- **Tooling:** TypeScript (`tsconfig.json`), Vite (`vite.config.ts`)
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ✨ Highlights
+
+- Responsive single-page engineering portfolio presenting full-stack/mobile builds and hardware/IoT prototypes.
+- Fast production bundle built with Vite and served over Firebase Hosting.
+- Environment-ready setup using `.env.example` for configuration without committing secrets.
+
+---
+
+## 🚀 Running Locally
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/frinzaegonvonnbiasora/fav-biasora-portfolio.git](https://github.com/frinzaegonvonnbiasora/fav-biasora-portfolio.git)
+   cd fav-biasora-portfolio

@@ -1,5 +1,4 @@
- 
-# Frinz Aegon Vonn Biasora — Engineering Portfolio
+﻿# Frinz Aegon Vonn Biasora — Engineering Portfolio
 
 Personal Computer Engineering portfolio web application showcasing software projects, web/mobile applications, and embedded hardware integration work.
 
@@ -7,7 +6,7 @@ Personal Computer Engineering portfolio web application showcasing software proj
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend:** React, TypeScript, Vite
 - **Hosting & Config:** Firebase Hosting (`.firebaserc`, `firebase.json`)
@@ -15,7 +14,7 @@ Personal Computer Engineering portfolio web application showcasing software proj
 
 ---
 
-## ✨ Highlights
+## Highlights
 
 - Responsive single-page engineering portfolio presenting full-stack/mobile builds and hardware/IoT prototypes.
 - Fast production bundle built with Vite and served over Firebase Hosting.
@@ -23,9 +22,26 @@ Personal Computer Engineering portfolio web application showcasing software proj
 
 ---
 
-## 🚀 Running Locally
+## Running Locally
 
 1. Clone the repository:
-   ```bash
-   git clone [https://github.com/frinzaegonvonnbiasora/fav-biasora-portfolio.git](https://github.com/frinzaegonvonnbiasora/fav-biasora-portfolio.git)
-   cd fav-biasora-portfolio
+   `git clone [https://github.com/frinzaegonvonnbiasora/fav-biasora-portfolio.git](https://github.com/frinzaegonvonnbiasora/fav-biasora-portfolio.git)`
+   `cd fav-biasora-portfolio`
+
+2. Install dependencies:
+   `npm install`
+
+3. Copy `.env.example` to `.env` if environment variables are needed, then start the dev server:
+   `npm run dev`
+
+4. Build for production:
+   `npm run build`
+
+---
+
+## Project Structure
+
+- `src/` — Application components, pages, styles, and data/configuration
+- `public/` — Static assets
+- `firebase.json` & `.firebaserc` — Firebase Hosting configuration
+- `.env.example` — Template for required environment variables
